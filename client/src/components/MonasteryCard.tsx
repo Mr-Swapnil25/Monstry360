@@ -19,7 +19,7 @@ export default function MonasteryCard({ monastery, onLearnMore, onAddToTrip }: M
   };
 
   return (
-    <Card className="group hover-elevate overflow-hidden h-full flex flex-col">
+    <Card className="group hover-elevate overflow-hidden h-full flex flex-col monastery-card">
       <div className="relative overflow-hidden">
         <img
           src={monastery.image}

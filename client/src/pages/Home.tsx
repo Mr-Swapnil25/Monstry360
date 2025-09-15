@@ -155,7 +155,7 @@ export default function Home() {
           <div className="max-w-2xl mx-auto flex flex-col gap-6">
             {/* Show at least two manuscripts */}
             <button
-              className="bg-background rounded-lg shadow p-6 flex flex-col md:flex-row gap-6 items-center hover:bg-accent/30 transition cursor-pointer w-full text-left"
+              className="bg-background rounded-lg shadow p-6 flex flex-col md:flex-row gap-6 items-center hover:bg-accent/30 transition cursor-pointer w-full text-left manuscript-item"
               onClick={() => navigate('/manuscripts/1')}
               aria-label="View Palm-leaf Buddhist Manuscript"
             >
@@ -169,7 +169,7 @@ export default function Home() {
               </div>
             </button>
             <button
-              className="bg-background rounded-lg shadow p-6 flex flex-col md:flex-row gap-6 items-center hover:bg-accent/30 transition cursor-pointer w-full text-left"
+              className="bg-background rounded-lg shadow p-6 flex flex-col md:flex-row gap-6 items-center hover:bg-accent/30 transition cursor-pointer w-full text-left manuscript-item"
               onClick={() => navigate('/manuscripts/2')}
               aria-label="View Tibetan Illuminated Manuscript"
             >

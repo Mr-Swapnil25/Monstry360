@@ -4,6 +4,7 @@ import { queryClient } from './lib/queryClient';
 import { QueryClientProvider } from '@tanstack/react-query';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
+import { initializeCursorsWithTouchSupport } from './lib/cursor';
 
 // Import components
 import Header from '@/components/Header';
@@ -89,6 +90,11 @@ function App() {
     if (savedLanguage && ['en', 'hi', 'ne', 'bn', 'bo'].includes(savedLanguage)) {
       setCurrentLanguage(savedLanguage);
     }
+  }, []);
+
+  // Initialize custom cursors
+  useEffect(() => {
+    initializeCursorsWithTouchSupport();
   }, []);
 
   return (
